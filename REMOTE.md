@@ -1,14 +1,14 @@
 # 2027 US Internships: Remote (US)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/18%20US%20Jobs-2563EB?style=for-the-badge" alt="18 US Jobs">
+  <img src="https://img.shields.io/badge/19%20US%20Jobs-2563EB?style=for-the-badge" alt="19 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Internships&utm_source=github&utm_medium=subpage_badge&utm_campaign=2027-Internships&utm_content=remote">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
   </a>
 </p>
 
-[Back to 2027 US Internships](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:25 UTC*
+[Back to 2027 US Internships](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:34 UTC*
 
 ---
 
@@ -17,6 +17,7 @@
 
 | Company | Position | Location | Salary | Apply | Age |
 |---|---|---|---|---|---|
+| <strong>Angi</strong> | Data Engineering Intern | Remote, US | - | <a href="https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 14d |
 | <strong>G2</strong> | AI Engineering Intern | Chicago, IL (Remote) | $24/hr | <a href="https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
 | <strong>Clera</strong> | Operations Intern | Salt Lake City, UT (Remote) | $20–$25/hr | <a href="https://jobs.ashbyhq.com/Clera/f9fb2262-cd04-41b6-8523-af13b0f50e50/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 24d |
 | <strong>Clera</strong> | Strategic Operations Intern | New York, NY (Remote) | - | <a href="https://jobs.ashbyhq.com/Clera/98b46336-8ec9-44b6-95fb-32f6d12d44f8/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 24d |
